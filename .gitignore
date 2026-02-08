@@ -1,0 +1,12 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+test-results.xml
+*.log
+.env
+.env.local
+.DS_Store
+dist/
+build/

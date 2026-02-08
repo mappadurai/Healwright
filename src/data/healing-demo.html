@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Healing Demo</title>
+</head>
+
+<body>
+    <h1>Self-Healing Test Page</h1>
+
+    <!-- Scenario 1: ID Changed (but contains partial match) -->
+    <!-- Old Selector might have been: #submit-btn -->
+    <button id="submit-btn-v2" onclick="alert('Clicked!')">Submit Form</button>
+
+    <!-- Scenario 2: Text Match -->
+    <button class="dynamic-class-123">Dynamic Button Text</button>
+
+    <br><br>
+
+    <!-- Scenario 3: Complex Structure (AI Challenge) -->
+    <!-- We will try to find this element using a very descriptively inaccurate selector like '#checkout-confirm' -->
+    <div style="border: 1px solid #ccc; padding: 20px; width: 300px; margin-top: 20px;">
+        <h3>AI Challenge Area</h3>
+        <p>Find the button below based on context.</p>
+        <div style="display: flex; justify-content: flex-end;">
+            <!-- This is NOT a button tag, has NO ID, and generic text. But visually it is the 'Confirm Action' button -->
+            <span id="random-id-gen-999" role="button" onclick="alert('AI Clicked!')"
+                style="background: blue; color: white; padding: 5px 10px; cursor: pointer;">
+                Confirm Action
+            </span>
+        </div>
+    </div>
+
+</body>
+
+</html>
